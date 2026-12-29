@@ -2,7 +2,7 @@
 
 A Chrome extension that fills bank transfer forms in one click, using the floating bubble or a hotkey.
 
-[![Download](https://img.shields.io/badge/Download-ZIP-1a73e8?style=for-the-badge)]()
+[![Download](https://img.shields.io/badge/Download-ZIP-1a73e8?style=for-the-badge)](https://github.com/mdshakiburrahman6/Auto-Filler-Extention-v2-firefox/releases/download/v2/Auto-Filler-Extention-v2-firefox.zip)
 
 ## Install (Firefox)
 
