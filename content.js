@@ -160,11 +160,19 @@
   );
 
   // Exactly one visible, enabled button whose text is "Transfer"; otherwise null
+  // The label is "Transfer" plus the amount, which changes, so match the start of the text.
+  // Prefer a button inside the same form as the transfer fields.
   const findTransferButton = () => {
     const btns = [...document.querySelectorAll('button, input[type=submit], input[type=button], [role=button]')]
       .filter(b => b.offsetParent !== null && !b.disabled)
-      .filter(b => /^\s*transfer\s*$/i.test(b.innerText || b.value || ''));
-    return btns.length === 1 ? btns[0] : null;
+      .filter(b => {
+        const t = (b.innerText || b.value || '').trim();
+        return /^transfer\b/i.test(t) && !/anyway/i.test(t);
+      });
+    const form = visibleInputs()[0]?.closest('form');
+    const inForm = form ? btns.filter(b => form.contains(b)) : [];
+    const pool = inForm.length ? inForm : btns;
+    return pool.length === 1 ? pool[0] : null;
   };
 
   async function bulkAction(type) {

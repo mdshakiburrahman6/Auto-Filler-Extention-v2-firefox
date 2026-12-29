@@ -1,17 +1,31 @@
 # Bank Form Autofill
 
-A Chrome extension that fills bank transfer forms in one click, using the floating bubble or a hotkey.
+A Firefox extension that fills bank transfer forms in one click, using the floating bubble or a hotkey.
 
-[![Download](https://img.shields.io/badge/Download-ZIP-1a73e8?style=for-the-badge)](https://github.com/mdshakiburrahman6/Auto-Filler-Extention-v2-firefox/releases/download/v2/Auto-Filler-Extention-v2-firefox.zip)
+[![Download](https://img.shields.io/badge/Download-ZIP-1a73e8?style=for-the-badge)](https://github.com/mdshakiburrahman6/Auto-Filler-Extention/archive/refs/heads/main.zip)
+
+## Requirements
+
+- Firefox **140 or later** (desktop). Firefox for Android is not supported.
 
 ## Install (Firefox)
 
 1. Download the ZIP above and unzip it.
-2. Open `chrome://extensions`.
-3. Turn on **Developer mode** (top right).
-4. Click **Load unpacked** and select the unzipped folder. This is the folder that directly contains `manifest.json`.
-5. The settings page opens. Enter your bank details and click **Save**.
-6. Pin the extension (puzzle icon > pin) so you can reopen settings anytime.
+2. Open `about:debugging` and click **This Firefox** in the left sidebar.
+3. Click **Load Temporary Add-on…** and select the `manifest.json` file inside the unzipped folder.
+4. The settings page opens. Enter your bank details and click **Save**.
+5. Pin the extension (puzzle icon > pin) so you can reopen settings anytime.
+
+A temporary add-on stays installed only until Firefox restarts. You will need to load it again after each restart.
+
+## Install (Chrome / Edge / Brave)
+
+This folder is the Firefox build. For Chromium browsers, use the Chrome build instead.
+
+## Changes in this version
+
+- Settings page has a refreshed look, with light and dark mode that follows your system setting.
+- **Submit** confirmation lists every field of the active profile (label, account holder name, routing number, account number and type) before any transfer is clicked. This is shown in both the settings page and the floating panel.
 
 ## Use
 
